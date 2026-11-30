@@ -1,49 +1,32 @@
-# Work in progress!!! 
-
 # ULX5M-M2
 GateMate FPGA on M2 card
 
 ![TOP](/pic/ulx5m-m2-v2-top.jpg)
 ![BOTTOM](/pic/ulx5m-m2_v2-bottom.jpg)
 
-## Blinky
+## ULX5M-M2 single board panel for easy assembly
 
-[![Blinky video](/pic/ulx5m-m2-blinky.png)](/pic/ulx5m-m2-blinky.mp4)
+![PANEL](/pic/ULX5M-M2_panel.jpg)
 
-## SerDes test 
+## ULX5M-M2 v0.2 connected to Raspberry Pi CM5 on Raspberry IO board
 
-For initial test of V0.1 SerDes We have used messy setup.
-On CM5 BaseBoard we have our ULX5M-GS board, and on M2 HAT we have M2 v0.1 board
-PCIe lines are connected with small cable.
-We have successfull data transfer and 1.25Gbit/s is without errors
-2.5G is with some filter adjustment (v0.2) in good shape - almost without errors so usable!
-We did not manage to get higher that 2.5G connections between v005 GS and M2 v0.1
+![CM5](/pic/ULX5M-M2-CM5.jpg)
 
-![BOTTOM](/pic/Messy_Test.jpg)
+## ULX5M-M2 v0.2 with added JTAG and USB connection
 
-#### ULX5M-M2 V001
+![JTAG](/pic/ULX5M-M2-JTAG_USB.jpg)
+
+#### ULX5M-M2 V0.2
 
 - [x] JTAG 
 - [x] FLASH
 - [x] LEDs
 - [x] Blinkey
 - [x] USB - device shows up
-- [] BTNS
-- [] SDRAM
-- [x] SerDes with connection to ULX5M-GS - low speed 1.25Gbit/s SerDes transfer.
-- [] PCIe
-
-#### ULX5M-M2 V002 - ordered
-
-- [] JTAG 
-- [] FLASH
-- [] LEDs
-- [] Blinkey
-- [] USB - device shows up
-- [] BTNS
-- [] SDRAM
-- [] SerDes with connection to ULX5M-GS I am getting low speed SerDes transfer.
-- [] PCIe
+- [x] BTNS
+- [x] SDRAM
+- [x] SerDes with connection to CM5 - 2.5G wokring stabile, 5G connects and works but disconnects in burst
+- [x] PCIe
 
 ## References
 
@@ -57,7 +40,7 @@ https://github.com/YosysHQ/prjpeppercorn-test-cases
 
 https://github.com/YosysHQ/prjpeppercorn
   
-https://github.com/chili-chips-ba/openCologne
+https://github.com/chili-chips/openCologne
 
 https://www.chili-chips.xyz/open-cologne
 
@@ -79,7 +62,7 @@ https://nlnet.nl/project/openCologne/
 
 https://nlnet.nl/project/OpenCologne-PCIe/
 
-https://github.com/chili-chips-ba/openCologne-PCIE
+https://github.com/chili-chips/openCologne-PCIE
 
 This project was funded through the NGI0 Commons Fund, a fund established by NLnet with financial support from the European Commission's Next Generation Internet programme, under the aegis of DG Communications Networks, Content and Technology under grant agreement No 101135429. Additional funding is made available by the Swiss State Secretariat for Education, Research and Innovation (SERI).
 
